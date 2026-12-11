@@ -2722,6 +2722,7 @@ id	description	en	local
 		PHOTOSENSITIVITY WARNING	光過敏性発作に関する警告
 		A small percentage of individuals may experience seizures when exposed, to certain visual images, including light patterns or flashing lights, even with no history of epilepsy or seizures.	てんかんや発作の既往歴がない場合でも, 特定の光のパターンや明滅などの視覚的イメージに晒されることで, ごく一部の人には発作症状が現れる場合があります.
 		IMMEDIATELY stop playing and consult a doctor if you experience any symptoms.	プレイ中に何らかの症状を感じた場合は, "すぐに"ゲームプレイを中止し, 医師に相談してください.
+		Export Model	モデルをエクスポート
 def_01_block_name		Block	ブロック
 def_01_block_desc		The block is a quarter-metre in size. Components can be attached to all 6 faces.	このブロックは25センチメートルの大きさです. 6面全てに部品を取り付けられます.
 def_01_block_s_desc		Basic cube-shaped building block.	立方体型の基本的なブロックです.
